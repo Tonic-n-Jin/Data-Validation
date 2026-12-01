@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0",
+  "studyId": "MK-9999-001",
+  "title": "A Phase 2, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of MK-9999 in Adults with Moderate-to-Severe Plaque Psoriasis",
+  "protocolVersion": "1.0",
+  "phase": "Phase 2",
+  "therapeuticArea": "Immunology",
+  "sponsor": {
+    "name": "Merck Sharp & Dohme LLC",
+    "contactName": "Jane Doe",
+    "contactEmail": "jane.doe@example.com"
+  },
+  "cro": {
+    "name": "Example Clinical Research, Inc.",
+    "contactName": "John Smith",
+    "contactEmail": "john.smith@example.com"
+  },
+  "plannedEnrollment": 240,
+  "objectives": [
+    {
+      "level": "PRIMARY",
+      "description": "To evaluate the efficacy of MK-9999 compared with placebo",
+      "endpoints": [
+        "Proportion of participants achieving PASI 75 at Week 16"
+      ]
+    },
+    {
+      "level": "SECONDARY",
+      "description": "To evaluate the safety and tolerability of MK-9999",
+      "endpoints": [
+        "Incidence of treatment-emergent adverse events through Week 24",
+        "Proportion of participants discontinuing study intervention due to an adverse event"
+      ]
+    },
+    {
+      "level": "EXPLORATORY",
+      "description": "To characterize the pharmacokinetics of MK-9999",
+      "endpoints": [
+        "Trough plasma concentration (Ctrough) at Weeks 4, 8 and 16"
+      ]
+    }
+  ],
+  "inclusionCriteria": [
+    "Male or female participants aged 18 to 75 years at the time of signing informed consent",
+    "Diagnosis of chronic plaque psoriasis for at least 6 months before randomization",
+    "PASI score ≥ 12 and body surface area involvement ≥ 10% at screening and baseline",
+    "Able and willing to provide written informed consent"
+  ],
+  "exclusionCriteria": [
+    "Non-plaque forms of psoriasis (e.g., erythrodermic, guttate, or pustular)",
+    "Prior treatment with any IL-17 or IL-23 inhibitor",
+    "Active or latent tuberculosis that has not been adequately treated",
+    "Pregnant or breastfeeding, or planning to become pregnant during the study"
+  ],
+  "timeline": [
+    { "name": "Protocol Finalization", "plannedDate": "2027-01-15" },
+    { "name": "First Participant In", "plannedDate": "2027-03-01" },
+    { "name": "Last Participant In", "plannedDate": "2027-11-30" },
+    { "name": "Database Lock", "plannedDate": "2028-06-30" }
+  ]
+}

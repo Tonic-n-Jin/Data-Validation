@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: protocol-service
+  servlet:
+    multipart:
+      max-file-size: 10MB      # largest .docx accepted by /extract
+      max-request-size: 11MB
+
+server:
+  port: 8080
+  shutdown: graceful
+  error:
+    include-stacktrace: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health        # /actuator/health (+ /liveness, /readiness for Kubernetes)
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html     # OpenAPI JSON at /v3/api-docs
+
+protocol:
+  docx:
+    # POI zip-bomb guard: largest uncompressed part allowed inside an uploaded .docx (100 MB)
+    max-entry-bytes: 104857600
