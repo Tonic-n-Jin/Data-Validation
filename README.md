@@ -1,3 +1,5 @@
+https://gist.github.com/Tonic-n-Jin/473db1f0759dc08f899879db1f826dbd
+
 # Data Validation
 
 A project about validating structured data with [Pydantic](https://docs.pydantic.dev/).
